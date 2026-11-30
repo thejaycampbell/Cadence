@@ -5,6 +5,8 @@ description: Use when the user wants to get their first users, plan a launch, gr
 
 # Marketing for Founders
 
+> Adapted from [Marketing for Founders](https://github.com/EdoStra/Marketing-for-Founders) by Edoardo Stradella, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Reorganized as a Claude skill for Cadence. This file is shared under the same license.
+
 Practical marketing resources to get the first 10 / 100 / 1,000 users for a SaaS, app, or startup — without a big budget.
 
 ## How to Use This Skill

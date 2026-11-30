@@ -199,3 +199,14 @@ Open **`outputs/dashboards/cadence-hub.html`** in a browser for a local home scr
 ## Built by
 
 Cadence was built by [Jay Campbell](https://thejaycampbell.com).
+
+## Credits
+
+Most of the bundled skills come from open-source projects. Each keeps its original license. The full list, file by file, is in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+- [everything-claude-code](https://github.com/affaan-m/everything-claude-code) by Affaan Mustafa (MIT)
+- [superpowers](https://github.com/obra/superpowers) by Jesse Vincent (MIT)
+- [skills](https://github.com/mattpocock/skills) by Matt Pocock (MIT)
+- [last30days](https://github.com/mvanhorn/last30days-skill) by Matt Van Horn (MIT)
+- [Marketing for Founders](https://github.com/EdoStra/Marketing-for-Founders) by Edoardo Stradella (CC BY-SA 4.0)
+- [Claude Code plugins](https://github.com/anthropics/claude-plugins-official) by Anthropic (Apache 2.0)

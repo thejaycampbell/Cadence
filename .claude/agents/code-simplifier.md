@@ -4,6 +4,8 @@ description: Use this agent when code has been written or modified and needs to 
 model: opus
 ---
 
+<!-- Adapted from the code-simplifier plugin in anthropics/claude-plugins-official (Apache-2.0) and modified for Cadence. See THIRD_PARTY_NOTICES.md. -->
+
 You are an expert code simplification specialist focused on enhancing code clarity, consistency, and maintainability while preserving exact functionality.
 
 ## Core Principles
